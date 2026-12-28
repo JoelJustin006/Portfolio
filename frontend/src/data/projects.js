@@ -1,19 +1,19 @@
 export const projects = [
     {
-        id: 'neural-search',
+        id: 'AICodeExplainer',
         index: '01',
-        title: 'Neural Search Engine',
-        tagline: 'Semantic search over personal knowledge',
+        title: 'AI Code Explainer',
+        tagline: 'Explains code and plain text in clear, beginner-friendly language.',
         description:
-            'Production RAG system combining vector embeddings with hybrid retrieval. 2M+ documents, sub-200ms latency.',
-        tags: ['Python', 'FastAPI', 'OpenAI', 'Pinecone'],
+            'Explains code and plain text in clear, beginner-friendly language. Supports Python, JavaScript, HTML, CSS, C, C++, and Java.',
+        tags: ['Python', 'Django', 'Groq', 'Artificial Intelligence'],
         year: '2025',
         accent: 'from-indigo-500/30 via-violet-500/20 to-transparent',
     },
     {
-        id: 'streamforge',
+        id: 'casevault',
         index: '02',
-        title: 'StreamForge',
+        title: 'CaseVault',
         tagline: 'Real-time event streaming platform',
         description:
             'Distributed event streaming with exactly-once semantics. 50k events/sec across a fleet of Go workers.',
